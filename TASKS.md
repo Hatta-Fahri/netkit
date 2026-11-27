@@ -5,7 +5,7 @@ Aturan: kerjakan berurutan, satu tugas per sesi. Centang `[x]` hanya jika kriter
 ## Fase 0 — Setup
 - [x] **T0.1 Instal Laravel**: `composer create-project laravel/laravel netkit`, catat versi di `CLAUDE.md`.
   - Selesai jika: `php artisan serve` menampilkan halaman awal.
-- [ ] **T0.2 Konfigurasi MySQL**: buat database `netkit`, atur `.env`, jalankan `php artisan migrate`.
+- [x] **T0.2 Konfigurasi MySQL**: buat database `netkit`, atur `.env`, jalankan `php artisan migrate`.
   - Selesai jika: migrate sukses tanpa error.
 - [ ] **T0.3 Frontend dasar**: pasang Alpine.js dan htmx lewat npm, import di `app.js`; pastikan Tailwind aktif via Vite.
   - Selesai jika: komponen Alpine contoh dan class Tailwind tampil di halaman uji.

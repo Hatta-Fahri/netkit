@@ -60,6 +60,7 @@ Boost replaces these bootstrap instructions with guidelines tailored to the appl
 | Node.js          | 24.4.1        |
 | Tailwind CSS     | 4.x           |
 | Vite             | 8.x           |
+| MySQL            | 9.3.0         |
 
 ## Status Setup
 
@@ -67,3 +68,4 @@ Boost replaces these bootstrap instructions with guidelines tailored to the appl
 - `php artisan serve` berhasil menampilkan halaman awal (HTTP 200)
 - NPM dependencies sudah di-install
 - Database default: SQLite (akan diubah ke MySQL di T0.2)
+- MySQL database `netkit` dibuat, `.env` dikonfigurasi ke MySQL, migration sukses (users, cache, jobs)
