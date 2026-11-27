@@ -69,3 +69,5 @@ Boost replaces these bootstrap instructions with guidelines tailored to the appl
 - NPM dependencies sudah di-install
 - Database default: SQLite (akan diubah ke MySQL di T0.2)
 - MySQL database `netkit` dibuat, `.env` dikonfigurasi ke MySQL, migration sukses (users, cache, jobs)
+- Alpine.js, htmx.org di-install via npm, di-import di `app.js`; Tailwind CSS aktif via Vite
+- Halaman uji `/test` menampilkan komponen Alpine (counter) dan class Tailwind dengan benar

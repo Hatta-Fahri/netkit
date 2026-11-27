@@ -7,7 +7,7 @@ Aturan: kerjakan berurutan, satu tugas per sesi. Centang `[x]` hanya jika kriter
   - Selesai jika: `php artisan serve` menampilkan halaman awal.
 - [x] **T0.2 Konfigurasi MySQL**: buat database `netkit`, atur `.env`, jalankan `php artisan migrate`.
   - Selesai jika: migrate sukses tanpa error.
-- [ ] **T0.3 Frontend dasar**: pasang Alpine.js dan htmx lewat npm, import di `app.js`; pastikan Tailwind aktif via Vite.
+- [x] **T0.3 Frontend dasar**: pasang Alpine.js dan htmx lewat npm, import di `app.js`; pastikan Tailwind aktif via Vite.
   - Selesai jika: komponen Alpine contoh dan class Tailwind tampil di halaman uji.
 - [ ] **T0.4 Layout utama**: `layouts/app.blade.php` dengan navigasi (Kalkulator, Cheat Sheet, Generator, Troubleshooting, Lookup, Konsep, Catatan), mode gelap, responsif.
   - Selesai jika: navigasi berfungsi di desktop dan HP, toggle gelap bekerja dan tersimpan.
